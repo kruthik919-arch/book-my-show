@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Selection Mockup</title>
+    <style>
+        /* Basic Styling and Variables */
+        :root {
+            --primary-red: #f84464;
+            --dark-bg: #1a1a1a;
+            --light-text: #ffffff;
+            --card-bg: #fff;
+            --border-color: #ddd;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+        }
+
+        /* --- Header (Movie Details) --- */
+        .header-bar {
+            background-color: var(--dark-bg);
+            color: var(--light-text);
+            padding: 15px 50px;
+            display: flex;
+            align-items: center;
+        }
+
+        .header-bar h2 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        .header-bar p {
+            margin: 0 0 0 20px;
+            font-size: 14px;
+            color: #ccc;
+        }
+
+        /* --- Main Selection Area --- */
+        .main-container {
+            padding: 20px 50px;
+        }
+
+        /* --- Date Selector --- */
+        .date-selector {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 30px;
+            padding: 10px 0;
+            overflow-x: auto;
+        }
+
+        .date-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 10px 15px;
+            text-align: center;
+            cursor: pointer;
+            min-width: 80px;
+            transition: background-color 0.2s, border-color 0.2s;
+        }
+
+        .date-card:hover {
+            border-color: var(--primary-red);
+        }
+
+        .date-card.active {
+            background-color: var(--primary-red);
+            color: var(--light-text);
+            border-color: var(--primary-red);
+        }
+
+        .date-card .day {
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .date-card .month {
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        /* --- Theater/Showtime Listings --- */
+        .theater-listing {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .theater-header {
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .theater-header h3 {
+            margin: 0;
+            font-size: 18px;
+            color: #333;
+        }
+
+        .showtime-list {
+            padding: 15px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .showtime-button {
+            border: 1px solid var(--primary-red);
+            color: var(--primary-red);
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .showtime-button:hover {
+            background-color: var(--primary-red);
+            color: var(--light-text);
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-bar">
+        <h2>Mannan (2D)</h2>
+        <p>English | 2h 15m |Comedy</p>
+    </header>
+
+    <main class="main-container">
+
+        <h3>Select Date</h3>
+        <div class="date-selector">
+            <div class="date-card">
+                <div class="day">TODAY</div>
+                <div class="month">NOV 18</div>
+            </div>
+            <div class="date-card active">
+                <div class="day">WED</div>
+                <div class="month">NOV 19</div>
+            </div>
+            <div class="date-card">
+                <div class="day">THU</div>
+                <div class="month">NOV 20</div>
+            </div>
+            <div class="date-card">
+                <div class="day">FRI</div>
+                <div class="month">NOV 21</div>
+            </div>
+            <div class="date-card">
+                <div class="day">SAT</div>
+                <div class="month">NOV 22</div>
+            </div>
+            <div class="date-card">
+                <div class="day">SUN</div>
+                <div class="month">NOV 23</div>
+            </div>
+        </div>
+
+        <h3>Select Theater and Show Time</h3>
+
+        <div class="theater-listing">
+            <div class="theater-header">
+                <h3>Bharath theater</h3>
+                <p>M-Ticket | Food & Beverage</p>
+            </div>
+            <div class="showtime-list">
+                <a href="seat.html" class="showtime-button">09:30 AM</a>
+                <a href="seat.html" class="showtime-button">12:15 PM</a>
+                <a href="seat.html" class="showtime-button">03:00 PM</a>
+                <a href="seat.html" class="showtime-button">06:15 PM</a>
+                <a href="seat.html" class="showtime-button">10:30 PM</a>
+            </div>
+        </div>
+
+        <div class="theater-listing">
+            <div class="theater-header">
+                <h3>srinivasa theater</h3>
+                <p>M-Ticket</p>
+            </div>
+            <div class="showtime-list">
+                <a href="seat.html" class="showtime-button">09:30 AM</a>
+                <a href="seat.html" class="showtime-button">12:15 PM</a>
+                <a href="seat.html" class="showtime-button">03:00 PM</a>
+                <a href="seat.html" class="showtime-button">06:15 PM</a>
+                <a href="seat.html" class="showtime-button">10:30 PM</a>
+            </div>
+        </div>
+
+        <div class="theater-listing">
+            <div class="theater-header">
+                <h3>Asian paradise</h3>
+                <p>Only Standard Screens</p>
+            </div>
+            <div class="showtime-list">
+               <a href="seat.html" class="showtime-button">09:30 AM</a>
+                <a href="seat.html" class="showtime-button">12:15 PM</a>
+                <a href="seat.html" class="showtime-button">03:00 PM</a>
+                <a href="seat.html" class="showtime-button">06:15 PM</a>
+                <a href="seat.html" class="showtime-button">10:30 PM</a>
+            </div>
+        </div>
+    </main>
+
+
+</body>
+</html>

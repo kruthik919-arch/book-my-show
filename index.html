@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookMyShow Mockup</title>
+    <style>
+        /* Basic Reset and Variables */
+        :root {
+            --primary-red: #f84464;
+            --dark-bg: #292929;
+            --light-text: #ffffff;
+            --secondary-text: #ccc;
+            --card-bg: #333;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5; /* Light background for the overall page */
+            color: #333;
+        }
+
+        /* --- Header/Navigation --- */
+        .header {
+            background-color: var(--dark-bg);
+            color: var(--light-text);
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-red);
+        }
+
+        .location-menu {
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* --- Main Content Area --- */
+        .main-content {
+            padding: 20px 50px;
+        }
+
+        .section-title {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--dark-bg);
+        }
+
+        .movie-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        /* --- Movie Card Styling --- */
+        .movie-card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            color: var(--light-text);
+        }
+
+        .movie-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .movie-poster {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            /* Placeholder background - you would replace this with an actual image */
+            background-color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            color: var(--secondary-text);
+        }
+
+        .movie-info {
+            padding: 15px;
+        }
+
+        .movie-info h3 {
+            margin-top: 0;
+            margin-bottom: 5px;
+            font-size: 18px;
+            color: var(--light-text);
+        }
+
+        .movie-info p {
+            margin: 0;
+            font-size: 14px;
+            color: var(--secondary-text);
+        }
+
+        .rating {
+            color: gold;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .book-button { /* Change this to a.book-button if needed, or keep it generic */
+            display: block;
+            /* ... other styles ... */
+            text-decoration: none; /* Crucial for links to remove the underline */
+            /* ... other styles ... */
+            border: none;
+            cursor: pointer;
+        }
+        
+        .book-button:hover {
+            background-color: #d1304d;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">kruthik</div>
+        <div class="search-bar">
+            <input type="text" placeholder="Search for Movies, Events, Plays, Sports..." style="padding: 8px; border-radius: 4px; border: none; width: 300px;">
+        </div>
+        <div class="location-menu">
+            <span>karimnagar</span>
+            <button class="book-button" style="width: auto; margin: 0; padding: 5px 10px;">Sign In</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <h2 class="section-title">Recommended Movies</h2>
+
+        <div class="movie-list">
+            
+            <div class="movie-card">
+                <div class="movie-poster">Sudharshan 2.0 </div>
+                <div class="movie-info">
+                    <div class="rating">⭐ 9.2/10</div>
+                    <h3>Sudharshan 2.0</h3>
+                    <p>Action/Adventure/Sci-Fi</p>
+                   <a href="booking.html" class="book-button">Book Tickets</a>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster">Mannan</div>
+                <div class="movie-info">
+                    <div class="rating">⭐ 8.5/10</div>
+                    <h3> Mannan</h3>
+                    <p>Comedy</p>
+                     <a href="bookmyshow_bookingm.html" class="book-button">Book Tickets</a>>
+                </div>
+            </div>
+
+            <div class="movie-card">
+                <div class="movie-poster">MARK 3</div>
+                <div class="movie-info">
+                    <div class="rating">⭐ 7.9/10</div>
+                    <h3>MARK 3</h3>
+                    <p>Animation/Family</p>
+                    <a href="bookmyshow_booking3.html" class="book-button">Book Tickets</a>
+                </div>
+            </div>
+
+             <div class="movie-card">
+                <div class="movie-poster">Rushi IAS </div>
+                <div class="movie-info">
+                    <div class="rating">⭐ 9.5/10</div>
+                    <h3>Rushi IAS</h3>
+                    <p>ACTION</p>
+                     <a href="bookmyshow_bookingr.html" class="book-button">Book Tickets</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
